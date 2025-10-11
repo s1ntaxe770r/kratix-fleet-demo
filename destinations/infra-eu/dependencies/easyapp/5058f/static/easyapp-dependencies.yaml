@@ -4759,7 +4759,7 @@ spec:
           status: {}
   destinationSelectors:
   - matchLabels:
-      environment: dev
+      zone: eu
   workflows:
     resource:
       configure:
@@ -6618,7 +6618,7 @@ spec:
           status: {}
   destinationSelectors:
   - matchLabels:
-      environment: dev
+      zone: eu
   workflows:
     resource:
       configure:

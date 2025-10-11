@@ -4,4 +4,4 @@ metadata:
   name: todo
   namespace: default
 spec:
-  image: syntasso/sample-todo-app:v0.1.2
+  image: ghcr.io/s1ntaxe770r/webapp-v1:latest

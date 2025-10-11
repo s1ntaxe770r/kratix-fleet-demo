@@ -1,0 +1,7 @@
+apiVersion: marketplace.kratix.io/v1alpha1
+kind: deployment
+metadata:
+  name: todo
+  namespace: default
+spec:
+  image: syntasso/sample-todo-app:v0.1.2

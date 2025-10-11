@@ -1,0 +1,7 @@
+apiVersion: marketplace.kratix.io/v1alpha1
+kind: deployment
+metadata:
+  name: todo
+  namespace: default
+spec:
+  image: ghcr.io/s1ntaxe770r/webapp-v1:latest
